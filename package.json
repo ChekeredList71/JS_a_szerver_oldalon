@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "jest",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
     "dev": "nodemon -e js,ejs index.js"
   },
   "private": true,
@@ -17,6 +17,7 @@
     "nodemon": "^3.1.14"
   },
   "devDependencies": {
+    "@jest/globals": "^30.5.2",
     "jest": "^30.5.2"
   }
 }
